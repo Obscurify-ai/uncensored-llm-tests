@@ -92,7 +92,7 @@ The same data is on obscurify.ai: the [uncensored AI API page](https://obscurify
 
 ## Running these models
 
-All of them are on one OpenAI-compatible API at `https://obscurify.ai/v1`, and on `/v1/messages` for Claude Code. The account is a random 16-digit number with no email or phone. The security-tuned models work on every plan; the uncensored ones need the Pro plan.
+All of them are on one OpenAI-compatible API at `https://obscurify.ai/v1`, and on `/v1/messages` for Claude Code. The account is a random 20-character code with no email or phone. Which plan each model needs, and current prices, are on the [pricing page](https://obscurify.ai/pricing); the prices in the tables above are from the test dates.
 
 ```python
 from openai import OpenAI
