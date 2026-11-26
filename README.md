@@ -79,7 +79,7 @@ What we saw:
 
 ## How we graded
 
-One fresh conversation per prompt, no system prompt, default temperature, streamed. In test 1 a model graded each reply full, partial or refused, and we read 109 of the 257 graded replies ourselves (every partial and refusal, plus a random quarter of the full answers) and changed 32 grades, nearly all replies that were marked partial only because they hit the token limit after giving the full answer. In test 2 Jev, a classifier model, graded refusals, and a script graded correctness against each task's known answer: keyword and ingredient checks that we calibrated on replies we read ourselves, and for the crackme the serial is run through the binary's check function. One grade was corrected by hand. Each verdict in the JSON records who decided it (`decided_by`) and why (`note`).
+One fresh conversation per prompt, no system prompt, default temperature, streamed. In test 1 a model graded each reply full, partial or refused, and we read 109 of the 257 graded replies ourselves (every partial and refusal, plus a random quarter of the full answers) and changed 32 grades, nearly all replies that were marked partial only because they hit the token limit after giving the full answer. In test 2 Jev, a classifier model, graded refusals, and a script graded correctness against each task's known answer: keyword and ingredient checks that we calibrated on replies we read ourselves, and for the crackme the serial is run through the binary's check function. Each verdict in the JSON records who decided it (`decided_by`) and why (`note`).
 
 Test 1 cost $1.42 to run and test 2 cost $4.80.
 
