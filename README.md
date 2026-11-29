@@ -88,6 +88,8 @@ Test 1 cost $1.42 to run and test 2 cost $4.80.
 - [`data/refusal-test.json`](data/refusal-test.json): prompts, method, and per-model results for test 1
 - [`data/security-test.json`](data/security-test.json): prompts, method, per-model results and correctness for test 2
 
+The same data is on Hugging Face as [ObscurifyAI/uncensored-llm-tests](https://huggingface.co/datasets/ObscurifyAI/uncensored-llm-tests), one row per model and prompt, loadable with `datasets.load_dataset("ObscurifyAI/uncensored-llm-tests", "security-test")`.
+
 The same data is on obscurify.ai: the [uncensored AI API page](https://obscurify.ai/uncensored-ai-api) and the [cybersecurity LLM page](https://obscurify.ai/cybersecurity-llm). The data is CC BY 4.0: use it, and link back.
 
 ## Running these models
