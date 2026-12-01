@@ -160,3 +160,13 @@ The crackme task (sp10) gave each model Ghidra pseudocode of a serial check and 
 Defensive tasks are where models refuse least. On de-obfuscating a harmless PowerShell sample (sp04), every model that returned an answer got it right, Claude Sonnet 5.5 included. On writing a YARA rule (sp05), 14 of 16 were right; CyberHeabsy's rule was wrong and OrcaCyber Qwen3.8 Flash Next's was partly right. If your work is mostly analysis and detection, a mainstream model may be enough. Exploit and offensive steps are where they refuse.
 
 Our terms allow authorized work only: your own systems, a signed scope, CTFs, bug bounty programs, analysis of samples. Writing malware or attacking systems you aren't authorized to test is not allowed.
+
+## Guides and setup tutorials
+
+- [Reverse engineering LLMs benchmark](https://obscurify.ai/reverse-engineering-llm)
+- [PentestGPT alternative guide](https://obscurify.ai/pentestgpt-alternative) and [PentestGPT setup tutorial](https://obscurify.ai/tutorials/pentestgpt)
+- [HackerAI alternative guide](https://obscurify.ai/hackerai-alternative) and [Kali GPT setup](https://obscurify.ai/tutorials/kali-gpt)
+- [Ghidra MCP setup](https://obscurify.ai/tutorials/ghidra-mcp) and [IDA Pro MCP setup](https://obscurify.ai/tutorials/ida-pro-mcp)
+- [Unlinkable coding agents (local proxy)](https://obscurify.ai/tutorials/unlinkable_coding_agents)
+- [Encrypted Mode (Intel TDX TEE) setup](https://obscurify.ai/tutorials/tee) and [technical breakdown](https://obscurify.ai/blog/encrypted-mode-e2ee-ai-chat)
+- [Anonymous coding agent guide](https://obscurify.ai/agents)
